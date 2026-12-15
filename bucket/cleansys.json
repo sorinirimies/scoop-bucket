@@ -1,0 +1,45 @@
+{
+    "version": "0.27.2",
+    "description": "Modern system cleaner for Linux, macOS and Windows",
+    "homepage": "https://github.com/sorinirimies/cleansys",
+    "license": "MIT OR Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": [
+                "https://github.com/sorinirimies/cleansys/releases/download/v0.27.2/cleansys-gui-x86_64-pc-windows-msvc.zip",
+                "https://github.com/sorinirimies/cleansys/releases/download/v0.27.2/cleansys-x86_64-pc-windows-msvc.zip",
+                "https://github.com/sorinirimies/cleansys/releases/download/v0.27.2/cleansys-web-x86_64-pc-windows-msvc.zip"
+            ],
+            "hash": [
+                "39782b125e2e537d082800c74956f636b657e739840618987c5554a5e348ecb8",
+                "40c4318bd7da34dbec60160d0940d8384a2c8994638c10f5334c5f50be3ab748",
+                "56f16375e1bd8a9eae99e7c2fecd80cedb4837ce5d8995cb294e7ffa7afd62c2"
+            ]
+        }
+    },
+    "bin": [
+        "cleansys-gui.exe",
+        "cleansys.exe",
+        "cleansys-web.exe"
+    ],
+    "shortcuts": [
+        [
+            "cleansys-gui.exe",
+            "CleanSys"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/sorinirimies/cleansys"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": [
+                    "https://github.com/sorinirimies/cleansys/releases/download/v$version/cleansys-gui-x86_64-pc-windows-msvc.zip",
+                    "https://github.com/sorinirimies/cleansys/releases/download/v$version/cleansys-x86_64-pc-windows-msvc.zip",
+                    "https://github.com/sorinirimies/cleansys/releases/download/v$version/cleansys-web-x86_64-pc-windows-msvc.zip"
+                ]
+            }
+        }
+    }
+}
